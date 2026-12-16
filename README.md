@@ -1,6 +1,6 @@
 <div align="center">
 
-# Iman Janzadeh
+# Yousef Janzadeh
 
 ### Computer Science Student · Web Developer
 
